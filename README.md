@@ -108,6 +108,7 @@ The system is designed to support Python-based machine learning models that can:
 ##  Contributors
 
 * [Victor Vikram](https://github.com/VictorVikram007) – Developer, Designer, AI Research
+* [Tharuun Vivek](https://github.com/Tharuunvivek) – Developer, Designer, AI Research
 
 
 
